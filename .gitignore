@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+.env
+.DS_Store
+npm-debug.log*
+
+# Build output
+build/
+dist/
+
+# Logs
+logs
+*.log
+
+# OS or IDE
+.vscode/
+.idea/

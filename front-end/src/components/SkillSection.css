@@ -1,0 +1,198 @@
+.skills-section {
+    width: 100%;
+    height: auto;
+    padding: 80px 80px;
+}
+
+.skills-section h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    color: #ffffff;
+    text-align: center;
+    font-weight: 100;
+}
+
+.skills-section h1 span {
+    color: #ff007f;
+}
+
+.sortSkills {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    margin-top: 1rem;
+    /* border-bottom: 1px solid white; */
+    color: rgb(68, 68, 68);
+}
+
+.sortSkills h2 {
+    text-transform: capitalize;
+    font-weight: 100;
+    font-size: 1.3rem;
+
+}
+
+
+.skill-box span {
+    color: white;
+
+}
+
+.percentage {
+    width: 100%;
+    height: 7px;
+    background-color: #474748;
+    margin: .5rem auto;
+    border-radius: 10px;
+}
+
+.current {
+    height: 100%;
+    background: linear-gradient(90deg, #ff007f, #5f00e8);
+    border-radius: 10px;
+}
+
+.skills-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-buttons button {
+    background: transparent;
+    border: 1px solid #555;
+    color: #aaa;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-buttons button.active,
+.filter-buttons button:hover {
+    background: #ff007f;
+    border: 1px solid #ff007f;
+    color: #000;
+}
+
+.skills-grid .bi-pencil-fill {
+    position: absolute;
+    left: 2rem;
+    top: 1rem;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.skills-grid .bi-trash3-fill {
+    position: absolute;
+    right: 2rem;
+    top: 1rem;
+    color: rgb(255, 0, 0);
+    font-size: 1.2rem;
+}
+
+.skill-add {
+    /* height: 250px; */
+    background: transparent;
+    border: 3px dotted gray;
+    box-shadow: 0 4px 12px rgba(146, 143, 143, 0.1);
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Updated from justify-items */
+    transition: 1s;
+}
+.skill-add:hover{
+    border: 3px dotted #ff007f;
+}
+
+
+.skill-add i {
+    font-size: 3rem;
+    /* margin: 2rem; */
+    color: #ff007f;
+}
+
+.skill-add p {
+    margin: 1rem;
+    font-size: 14px;
+    color: #fff;
+    text-transform: capitalize;
+}
+
+.skill-box {
+    background: #1c0032;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(146, 143, 143, 0.1);
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.skill-box:hover {
+    transform: translateY(-5px);
+}
+
+.skill-box img {
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.skill-box p {
+    margin: 0;
+    font-size: 14px;
+    color: #fff;
+    text-transform: capitalize;
+
+}
+
+.pageSplit {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: .5rem;
+    gap: .3rem;
+}
+
+.pageSplit span {
+    padding: .5rem 1rem;
+    border: 1px solid #ff007f;
+    cursor: pointer;
+    border-radius: .2rem;
+    /* background-color: #ff007f; */
+}
+
+.pageSplit i {
+    padding: .5rem .5rem;
+    background-color: #1c0032;
+    cursor: pointer;
+    border-radius: .2rem;
+    transition: background ease-in-out .5s;
+}
+
+.pageSplit span:hover {
+    background-color: #ff007f;
+    
+}
+
+.pageSplit span i {
+    font-size: 1rem;
+}

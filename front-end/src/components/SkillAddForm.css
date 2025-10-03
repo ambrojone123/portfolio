@@ -1,0 +1,111 @@
+.skillAddMainSection{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    backdrop-filter: blur(50px);
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.skillAddMainSection h1{
+    font-weight: 100;
+    padding: 3rem;
+}
+.skillAddMainSection .skillAddForm{
+    width: 50%;
+    height: 500px;
+    background-color: #081b29;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;   
+    border-radius: 1rem; 
+    padding: 1rem; 
+    display: flex;
+    gap: 1rem;
+}
+ .skillAddMainSection .left{
+    width: 50%;
+    height: 100%;
+   flex-direction: column;
+    border-radius: 1rem;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.skillAddMainSection .addImageSection {
+    width: 80%;
+    height: 80%;
+    border: 3px dotted gray;
+    margin: auto;
+    border-radius: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ .skillAddMainSection .addImageSection span{
+    
+    color: rgb(102, 101, 101);
+}
+.skillAddMainSection .right{
+    width: 50%;
+    height: 100%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;  
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.skillAddMainSection .right label{
+     width: 90%;
+    height: 5px;
+    text-align: start;
+    /* background-color: #fff; */
+    display: flex;
+    margin: 0 auto;
+    font-size: .9rem;
+    text-transform: capitalize;
+    color: rgb(255, 255, 255);
+    font-weight: 100;
+}
+.skillAddMainSection .right input ,.skillAddMainSection .right textarea{
+    width: 90%;
+    margin: 0 0 .5rem 0;
+    background-color: #0b294b;
+    border: 1px solid #2e4d6f;
+    border-radius: 6px;
+    padding: 14px 18px;
+    font-size: 14px;
+    color: white;
+    outline: none;
+}
+.skillAddMainSection .add-buttons{
+    width: 90%;
+    display: flex;
+    margin: 1rem auto;
+    justify-content: center;
+    gap: 1rem;
+}
+.skillAddMainSection .add-buttons button{
+    width: 50%;
+     border-radius: 8px;
+     background-color: #0984ff;
+    border: none;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 100;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    align-self: flex-start;
+}
+.addImageSection img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}

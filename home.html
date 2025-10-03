@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Search Bar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      padding: 40px;
+    }
+
+    .search-container {
+      display: flex;
+      align-items: center;
+      border-bottom: 2px solid #5d4aff; /* purple/blue underline */
+      max-width: 400px;
+      padding: 5px 0;
+    }
+
+    .search-container svg {
+      width: 18px;
+      height: 18px;
+      margin-right: 10px;
+      stroke: gray;
+      flex-shrink: 0;
+    }
+
+    .search-input {
+      border: none;
+      outline: none;
+      font-size: 16px;
+      flex-grow: 1;
+      color: #333;
+    }
+
+    .search-input::placeholder {
+      color: #999;
+      font-weight: 300;
+    }
+
+    /* Optional: add subtle focus effect */
+    .search-input:focus {
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="search-container">
+   
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+    </svg>
+
+    <input type="text" class="search-input" placeholder="Search all templates..." />
+  </div>
+
+  <!-- Optional JS -->
+  <script>
+    const input = document.querySelector('.search-input');
+    input.addEventListener('input', () => {
+      console.log('Search:', input.value);
+    });
+  </script>
+
+</body>
+</html>
